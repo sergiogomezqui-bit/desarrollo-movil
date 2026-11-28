@@ -16,6 +16,7 @@ export default function AppRoutes() {
       <IonRouterOutlet>
         <Route exact path="/login" component={Login} />
         <Route exact path="/registro" component={Register} />
+        <Redirect exact from="/mapa" to="/login" />
         <Redirect to="/login" />
       </IonRouterOutlet>
     )

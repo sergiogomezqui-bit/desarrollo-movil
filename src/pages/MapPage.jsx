@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { IonContent, IonPage } from '@ionic/react'
+import { useHistory } from 'react-router-dom'
 import ReportMap from '../components/ReportMap'
 import ReportSheet from '../components/ReportSheet'
 import { useAuth } from '../context/AuthContext'
@@ -11,6 +12,7 @@ const f = (n, d = 1) => (typeof n === 'number' ? n.toFixed(d) : '–')
 
 export default function MapPage() {
   const { user, logout } = useAuth()
+  const history = useHistory()
   const { reports, loading, error, reload, add } = useReports(user?.id)
   const loc = useLocate()
   const accel = useAccelerometer()
@@ -47,7 +49,13 @@ export default function MapPage() {
               <strong>Alerta Campus</strong>
               <small>{loading ? 'Cargando reportes…' : `${reports.length} reporte${reports.length === 1 ? '' : 's'}`}</small>
             </div>
-            <button className="btn btn-ghost" onClick={logout}>
+            <button
+              className="btn btn-ghost"
+              onClick={async () => {
+                await logout()
+                history.replace('/login')
+              }}
+            >
               Salir
             </button>
           </header>
