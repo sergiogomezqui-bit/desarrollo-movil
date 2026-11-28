@@ -115,6 +115,15 @@ const ENTREGAS = [
     rama: 'parcial-2-sergio-gomez',
     demo: true,
   },
+  {
+    tipo: 'Parcial',
+    numero: 'P3',
+    titulo: 'Parcial 3',
+    resumen: 'Alerta Campus: reportes con ubicación, acelerómetro, clima y elevación guardados en Supabase y mostrados en un mapa.',
+    tecnologias: ['ionic', 'capacitor', 'supabase'],
+    rama: 'parcial-3-sergio-gomez',
+    demo: true,
+  },
 ]
 
 const TECNOLOGIAS = {
