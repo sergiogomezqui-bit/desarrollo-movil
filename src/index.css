@@ -1,0 +1,12 @@
+.mapa { height: 38vh; min-height: 240px; width: 100%; z-index: 0; }
+.panel { padding: 12px 16px; }
+.fila { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.cifras { display: flex; justify-content: space-around; text-align: center; margin: 8px 0 12px; }
+.cifras strong { display: block; font-size: 1.3rem; }
+.cifras span { font-size: 0.75rem; color: var(--ion-color-medium); }
+.direccion { font-size: 0.85rem; color: var(--ion-color-medium); margin: 4px 0 10px; }
+.alertas { margin-top: 12px; font-size: 0.85rem; }
+.alertas li { margin-bottom: 4px; }
+.foto { width: 100%; border-radius: 8px; margin-top: 10px; }
+.miniaturas { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.miniaturas img { width: 96px; height: 96px; object-fit: cover; border-radius: 6px; }
