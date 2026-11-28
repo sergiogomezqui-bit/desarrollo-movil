@@ -16,7 +16,7 @@ export default defineConfig({
         theme_color: '#0d7377',
         background_color: '#f2f6f9',
         display: 'standalone',
-        start_url: '/',
+        start_url: './',
         icons: [
           {
             src: 'pwa-192x192.png',

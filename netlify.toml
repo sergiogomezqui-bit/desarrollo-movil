@@ -1,0 +1,3 @@
+[build]
+  command = "cd pwa-clinica && npm install && npx vite build --base=/pwa/ --outDir ../dist/pwa --emptyOutDir && cd ../ionic-clinica && npm install && npx vite build --base=/ionic/ --outDir ../dist/ionic --emptyOutDir && cd .. && cp demo/index.html dist/index.html"
+  publish = "dist"
