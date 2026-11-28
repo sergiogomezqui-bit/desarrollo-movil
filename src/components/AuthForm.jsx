@@ -25,9 +25,12 @@ export default function AuthForm({ mode }) {
         if (needsConfirm) {
           setInfo('Te enviamos un correo para confirmar la cuenta. Después inicia sesión.')
           history.push('/login')
+        } else {
+          history.replace('/mapa')
         }
       } else {
         await login(email.trim(), password)
+        history.replace('/mapa')
       }
     } catch (err) {
       setError(err.message === 'Invalid login credentials' ? 'Correo o contraseña incorrectos.' : err.message)
