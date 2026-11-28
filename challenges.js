@@ -81,11 +81,38 @@ const ENTREGAS = [
   },
   {
     tipo: 'Challenge',
+    numero: '7',
+    titulo: 'Challenge 7',
+    resumen: 'App de sensores: una página por cada plugin de Capacitor (GPS, cámara, acelerómetro, batería, vibración, archivos y notificaciones).',
+    tecnologias: ['ionic', 'capacitor'],
+    rama: 'challenge-7',
+    demo: true,
+  },
+  {
+    tipo: 'Challenge',
+    numero: '8',
+    titulo: 'Challenge 8',
+    resumen: 'Mapa que graba recorridos con el GPS, avisa si no te mueves, guarda el historial y pone la ubicación en las fotos.',
+    tecnologias: ['ionic', 'capacitor'],
+    rama: 'challenge-8',
+    demo: true,
+  },
+  {
+    tipo: 'Challenge',
     numero: '9',
     titulo: 'Challenge 9',
     resumen: 'Tareas con Supabase: registro, login, lista en vivo y foto de perfil con la cámara.',
     tecnologias: ['ionic', 'supabase'],
     rama: 'challenge-9',
+    demo: true,
+  },
+  {
+    tipo: 'Parcial',
+    numero: 'P2',
+    titulo: 'Parcial 2',
+    resumen: 'App de misiones con cámara, movimiento y quietud, puntos y ranking en Firebase.',
+    tecnologias: ['ionic', 'capacitor', 'firebase'],
+    rama: 'parcial-2-sergio-gomez',
     demo: true,
   },
 ]
@@ -98,6 +125,7 @@ const TECNOLOGIAS = {
   firebase: { nombre: 'Firebase', texto: 'Inicio de sesión y bases de datos en la nube.' },
   dexie: { nombre: 'Dexie', texto: 'Base de datos guardada en el dispositivo.' },
   supabase: { nombre: 'Supabase', texto: 'Inicio de sesión, base de datos y archivos en tiempo real.' },
+  capacitor: { nombre: 'Capacitor', texto: 'Acceso a los sensores del teléfono.' },
 }
 
 function demoUrl(rama) {
