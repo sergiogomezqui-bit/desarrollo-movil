@@ -107,6 +107,15 @@ const ENTREGAS = [
     demo: true,
   },
   {
+    tipo: 'Challenge',
+    numero: '10',
+    titulo: 'Challenge 10',
+    resumen: 'Publicaciones consumidas de una API REST con axios: leer (GET), crear (POST), editar (PUT) y borrar (DELETE).',
+    tecnologias: ['ionic', 'react'],
+    rama: 'challenge-10',
+    demo: true,
+  },
+  {
     tipo: 'Parcial',
     numero: 'P2',
     titulo: 'Parcial 2',
