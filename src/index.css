@@ -1,0 +1,11 @@
+.lista { padding: 12px; display: grid; gap: 12px; max-width: 720px; margin: 0 auto; padding-bottom: 90px; }
+.tarjeta { background: #fff; color: #222; border: 1px solid #ddd; border-radius: 12px; padding: 12px 14px; }
+.tarjeta h2 { margin: 0 0 4px; font-size: 1.05rem; text-transform: capitalize; }
+.tarjeta p { margin: 6px 0; }
+.autor { color: #666; font-size: .85rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.comentarios { margin: 8px 0 0; padding-left: 18px; font-size: .85rem; color: #444; }
+.comentarios li { margin-bottom: 8px; }
+.nota { font-size: .85rem; color: #666; }
+.center { text-align: center; padding: 48px 16px; }
+.error { color: #c5000f; }
