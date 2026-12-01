@@ -4,13 +4,24 @@
 **Universidad Autónoma de Occidente - Cali**
 **Materia:** Desarrollo de Software para Plataformas Móviles
 
-App en Ionic React que consume una API REST con **axios** y usa los cuatro métodos HTTP de la clase 10: GET, POST, PUT y DELETE.
+App en Ionic React con dos pestañas que consumen APIs REST con **axios**:
+
+- **Giphy:** busca GIF en la API de Giphy, muestra los que están en tendencia, carga más resultados y guarda favoritos en el teléfono.
+- **Publicaciones (CRUD):** usa los cuatro métodos HTTP de la clase 10 (GET, POST, PUT y DELETE) sobre una API de pruebas.
 
 Demo: https://challenge-10--portafoliodesarrollomovil.netlify.app
 
 API usada: JSONPlaceholder (`https://jsonplaceholder.typicode.com`). Es una API pública de pruebas: responde a todos los métodos, pero no guarda los cambios de verdad. Por eso la app también actualiza su lista local después de cada respuesta.
 
-## Qué hace cada método
+## Pestaña Giphy
+
+- **GET** `/v1/gifs/trending`: al abrir la app muestra los 12 GIF del momento.
+- **GET** `/v1/gifs/search?q=...`: el buscador pide los GIF del texto escrito (botón Buscar o tecla Enter). "Cargar más" pide los siguientes con `offset`.
+- **Favoritos:** el corazón guarda el GIF en el teléfono (localStorage) y el botón Favoritos los muestra aunque no haya internet.
+- Si Giphy falla (sin conexión, clave inválida, límite de peticiones), sale el mensaje y el botón Reintentar.
+- La clave de Giphy va en `.env.production` (`VITE_GIPHY_KEY`). Las claves de Giphy para web son públicas y se limitan desde el panel de Giphy.
+
+## Pestaña Publicaciones: qué hace cada método
 
 - **GET** `/posts` y `/users`: al abrir la app se cargan 12 publicaciones y sus autores. `GET /posts/{id}/comments` carga los comentarios de una publicación con el botón Comentarios. Hay un indicador de carga, un mensaje de error con botón Reintentar y recarga al deslizar o con el botón Recargar.
 - **POST** `/posts`: el botón + abre un formulario (autor, título y contenido) y envía la publicación nueva. La API responde 201 y la publicación aparece arriba en la lista.
@@ -28,10 +39,13 @@ Cada acción muestra un aviso con el método, la ruta y el código de respuesta 
 
 ## Lo que se probó
 
-Se probó en Chrome con la API real, en tamaño de teléfono: la carga inicial, los comentarios de una publicación, crear (201), editar (200) y borrar (200), cada uno con su aviso.
+Se probó en Chrome con las APIs reales, en tamaño de teléfono. Giphy: tendencias, búsqueda, cargar más (12 a 24 GIF) y favoritos guardados. Publicaciones: la carga inicial, los comentarios de una publicación, crear (201), editar (200) y borrar (200), cada uno con su aviso.
 
 | Captura | Qué muestra |
 |---|---|
+| `capturas/07-giphy-tendencias.jpg` | Giphy: GIF en tendencia |
+| `capturas/08-giphy-busqueda.jpg` | Giphy: resultados de la búsqueda "gato" |
+| `capturas/09-giphy-favoritos.jpg` | Giphy: favoritos guardados |
 | `capturas/01-get-lista.jpg` | GET: lista de publicaciones |
 | `capturas/02-get-comentarios.jpg` | GET: comentarios de una publicación |
 | `capturas/03-post-crear.jpg` | POST: publicación creada, respuesta 201 |

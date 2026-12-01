@@ -9,3 +9,13 @@
 .nota { font-size: .85rem; color: #666; }
 .center { text-align: center; padding: 48px 16px; }
 .error { color: #c5000f; }
+.buscador { padding: 8px 12px 0; }
+.centrar { justify-content: center; text-align: center; }
+.gifs { padding: 8px 12px 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; max-width: 900px; margin: 0 auto; }
+.gif { margin: 0; background: #fff; color: #222; border: 1px solid #ddd; border-radius: 10px; overflow: hidden; }
+.gif img { width: 100%; height: 150px; object-fit: cover; display: block; background: #eee; }
+.gif figcaption { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 6px 8px; font-size: .75rem; }
+.gif figcaption > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.botones { display: flex; gap: 8px; flex-shrink: 0; }
+.botones button, .botones a { background: none; border: 0; padding: 0; color: #c5000f; font-size: 1.2rem; display: inline-flex; }
+.botones a { color: #3880ff; }

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import {
-  IonButton, IonButtons, IonContent, IonFab, IonFabButton, IonHeader, IonIcon, IonPage,
-  IonSpinner, IonTitle, IonToolbar, IonRefresher, IonRefresherContent, IonToast, IonAlert,
+  IonButton, IonContent, IonFab, IonFabButton, IonIcon,
+  IonSpinner, IonRefresher, IonRefresherContent, IonToast, IonAlert,
 } from '@ionic/react'
 import { add, createOutline, trashOutline, chatbubbleOutline } from 'ionicons/icons'
 import PostForm from '../components/PostForm'
@@ -86,13 +86,7 @@ export default function PostsPage() {
   }
 
   return (
-    <IonPage>
-      <IonHeader>
-        <IonToolbar color="primary">
-          <IonTitle>Publicaciones (API)</IonTitle>
-          <IonButtons slot="end"><IonButton onClick={load}>Recargar</IonButton></IonButtons>
-        </IonToolbar>
-      </IonHeader>
+    <>
       <IonContent>
         <IonRefresher slot="fixed" onIonRefresh={async (e) => { await load(); e.detail.complete() }}>
           <IonRefresherContent />
@@ -155,6 +149,6 @@ export default function PostsPage() {
 
         <IonToast isOpen={!!toast} message={toast} duration={3000} onDidDismiss={() => setToast('')} />
       </IonContent>
-    </IonPage>
+    </>
   )
 }
