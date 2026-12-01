@@ -110,7 +110,7 @@ const ENTREGAS = [
     tipo: 'Challenge',
     numero: '10',
     titulo: 'Challenge 10',
-    resumen: 'Publicaciones consumidas de una API REST con axios: leer (GET), crear (POST), editar (PUT) y borrar (DELETE).',
+    resumen: 'Consumo de APIs con axios: buscador de GIF con la API de Giphy (tendencias, búsqueda y favoritos) y publicaciones con GET, POST, PUT y DELETE.',
     tecnologias: ['ionic', 'react'],
     rama: 'challenge-10',
     demo: true,
