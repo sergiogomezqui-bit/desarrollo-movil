@@ -35,14 +35,14 @@ const clean = (list) =>
 
 // GET /trending: los GIF del momento
 export const getTrending = (offset = 0) =>
-  giphy.get('/trending', { params: { api_key: GIPHY_KEY, limit: LIMIT, offset } }).then((r) => ({
+  giphy.get('/trending', { params: { api_key: GIPHY_KEY, limit: LIMIT, offset, rating: 'g' } }).then((r) => ({
     gifs: clean(r.data.data),
     total: r.data.pagination.total_count,
   }))
 
 // GET /search: busca por texto
 export const searchGifs = (q, offset = 0) =>
-  giphy.get('/search', { params: { api_key: GIPHY_KEY, q, limit: LIMIT, offset, lang: 'es' } }).then((r) => ({
+  giphy.get('/search', { params: { api_key: GIPHY_KEY, q, limit: LIMIT, offset, rating: 'g', lang: 'es' } }).then((r) => ({
     gifs: clean(r.data.data),
     total: r.data.pagination.total_count,
   }))

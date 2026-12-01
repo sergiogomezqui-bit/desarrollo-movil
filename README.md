@@ -19,7 +19,8 @@ API usada: JSONPlaceholder (`https://jsonplaceholder.typicode.com`). Es una API 
 - **GET** `/v1/gifs/search?q=...`: el buscador pide los GIF del texto escrito (botón Buscar o tecla Enter). "Cargar más" pide los siguientes con `offset`.
 - **Favoritos:** el corazón guarda el GIF en el teléfono (localStorage) y el botón Favoritos los muestra aunque no haya internet.
 - Si Giphy falla (sin conexión, clave inválida, límite de peticiones), sale el mensaje y el botón Reintentar.
-- La clave de Giphy va en `.env.production` (`VITE_GIPHY_KEY`). Las claves de Giphy para web son públicas y se limitan desde el panel de Giphy.
+- Cumple lo que pide la clase 11: cuenta y app en Giphy, un campo de texto para buscar, los GIF mostrados en pantalla, la clave en variables de entorno y axios para llamar a la API.
+- La clave de Giphy va en variables de entorno: `.env.production` (`.env.example` muestra el formato) (`VITE_GIPHY_KEY`). Las claves de Giphy para web son públicas y se limitan desde el panel de Giphy.
 
 ## Pestaña Publicaciones: qué hace cada método
 
